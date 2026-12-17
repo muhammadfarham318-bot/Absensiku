@@ -1,7 +1,7 @@
 {
-  "name": "Absensi PT. Mega Citra Karya",
-  "short_name": "Absensi MCK",
-  "description": "Sistem Absensi Karyawan Online PT. Mega Citra Karya",
+  "name": "Sistem Absensi Bersama",
+  "short_name": "Absensi Bersama",
+  "description": "Sistem Absensi Karyawan Online",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
